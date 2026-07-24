@@ -1,0 +1,2 @@
+- In this repository you can find some elementary to somewhat advanced quantum network simulations implemented in Netsquid. 
+- Before using them you need to create an account on https://netsquid.org/ to be able to run the notebooks in addition to being able to access the documentations.
